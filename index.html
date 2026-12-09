@@ -143,17 +143,40 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isInte
 document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
 </script>observer.observe(el)});
 </body></html>
+<audio id="musik" loop>
+  <source src="assets/musik.mp3" type="audio/mpeg">
+</audio>
 
-<!-- MUSIK UNDANGAN PERNIKAHAN -->
-<div style="text-align:center; margin:20px auto;">
-  <iframe
-    width="280"
-    height="158"
-    src="https://www.youtube.com/embed/ZeFpigRaXbI?playsinline=1"
-    title="Musik Undangan Pernikahan"
-    frameborder="0"
-    allow="autoplay; encrypted-media"
-    allowfullscreen>
-  </iframe>
-</div>
+<button onclick="document.getElementById('musik').play()">
+  🎵 Putar Musik
+</button>
 
+<style>
+.teks-bergerak  {
+  animation: muncul 3s ease-in-out infinite alternate;
+  text-align: center;
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0.3;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+<h2 class="teks-bergerak">
+  The Wedding Of
+</h2>
+
+<h1 class="teks-bergerak">
+  Daffa & Vina
+</h1>
+
+<p class="teks-bergerak">
+  Dengan penuh cinta dan kebahagiaan
+</p>
